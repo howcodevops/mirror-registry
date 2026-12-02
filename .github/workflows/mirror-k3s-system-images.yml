@@ -56,6 +56,10 @@ jobs:
             source: docker.io/library/alpine:latest
             target: ghcr.io/howcodevops/alpine:latest
             
+          - name: alpine-kubectl
+            source: docker.io/alpine/kubectl:1.36.4
+            target: ghcr.io/howcodevops/alpine-kubectl:1.36.4
+            
     env:
       SOURCE_IMAGE: ${{ matrix.source }}
       TARGET_IMAGE: ${{ matrix.target }}
