@@ -23,7 +23,7 @@ jobs:
 
           - name: gcc
             source: docker.io/library/gcc:14
-            target: ghcr.io/howcodevops/docker.io/library/gcc:14
+            target: ghcr.io/howcodevops/gcc:14
 
     env:
       SOURCE_IMAGE: ${{ matrix.source }}
