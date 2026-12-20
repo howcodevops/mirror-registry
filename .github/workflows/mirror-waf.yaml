@@ -20,7 +20,10 @@ jobs:
           - name: modsecurity
             source: docker.io/owasp/modsecurity-crs:4.25.2-nginx-202612130112-lts
             target: ghcr.io/howcodevops/modsecurity-crs:4.25.2-nginx-202612130112-lts
-            
+
+          - name: gcc
+            source: docker.io/library/gcc:14
+            target: ghcr.io/howcodevops/docker.io/library/gcc:14
 
     env:
       SOURCE_IMAGE: ${{ matrix.source }}
